@@ -2,21 +2,16 @@
 
 ## Status
 
-LaunchProof v1.0.0 is released. It has not received an independent security audit. The project does
+LaunchProof CLI 1.1.x is the current release. It has not received an independent security audit. The project does
 not claim to be certified, compliant, or safe for every environment. Use it as a verification aid,
 not as a substitute for code review, threat modeling, or professional testing.
-
-The website and optional dashboard run at https://launchproof-rose.vercel.app. Tenant isolation, CSRF
-rejection, rate limits, account deletion, and CLI token revocation were tested against that
-deployment in Phase 21.8; GitHub repository consent and a CLI upload against a connected repository
-were not completed because GitHub required owner 2FA.
 
 ## Supported versions
 
 | Version | Supported                                             |
 | ------- | ----------------------------------------------------- |
-| 1.0.x   | Current release; security fixes are applied on `main` |
-| 0.1.x   | Superseded source preview                             |
+| 1.1.x   | Current release; security fixes are applied on `main` |
+| 1.0.x   | Superseded preview                                    |
 
 ## Reporting a vulnerability
 
@@ -24,7 +19,7 @@ Do **not** open a public issue containing exploit details, credentials, or repro
 could harm a deployed system.
 
 - Use the repository's private **Security advisory** channel (verified enabled):
-  https://github.com/MHK-ctrl/launchproof/security/advisories/new
+  https://github.com/MHK-ctrl/launchproof-cli/security/advisories/new
 - For non-sensitive reports, open a regular issue without exploit details or credentials.
 
 Please include:

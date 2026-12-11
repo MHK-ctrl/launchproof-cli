@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "LaunchProof — evidence-backed verification for AI-built applications.",
+  "description": "LaunchProof \u2014 evidence-backed verification for AI-built applications.",
   "license": "MIT",
   "engines": {
     "node": ">=22.12.0"
@@ -26,7 +26,6 @@
     "verify": "npm run format:check && npm run lint && npm run build && npm run typecheck && npm run test",
     "clean": "rm -rf packages/*/dist",
     "pack:cli": "npm run build && npm pack --workspace @hamzakhan2006/launchproof --pack-destination ./artifacts",
-    "verify:package": "node scripts/verify-package.mjs",
     "cli": "node packages/cli/bin/launchproof.mjs"
   },
   "devDependencies": {

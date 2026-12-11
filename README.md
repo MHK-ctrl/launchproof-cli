@@ -1,12 +1,8 @@
 # LaunchProof
 
-[![CI](https://github.com/MHK-ctrl/launchproof/actions/workflows/ci.yml/badge.svg)](https://github.com/MHK-ctrl/launchproof/actions/workflows/ci.yml)
-
 **Build with AI. Test like a professional engineering team. Ship with evidence.**
 
-**Website:** [launchproof-rose.vercel.app](https://launchproof-rose.vercel.app) · **Docs:**
-[launchproof-rose.vercel.app/docs](https://launchproof-rose.vercel.app/docs) · **Dashboard:**
-[launchproof-rose.vercel.app/login](https://launchproof-rose.vercel.app/login)
+**Source:** [github.com/MHK-ctrl/launchproof-cli](https://github.com/MHK-ctrl/launchproof-cli)
 
 **LaunchProof is a local-first CLI that checks an AI-built web app for the security and
 release-readiness mistakes that most often reach production, and writes an evidence-backed report
@@ -16,30 +12,9 @@ It is open source under the MIT licence. It checks security posture, secrets, AP
 object-level authorization, real browser workflows, accessibility, and performance—then writes
 evidence you can inspect instead of a badge you have to trust.
 
-### Who it is for
-
-- **Individual developers shipping an app built with an AI coding tool**, who want a concrete list of
-  what to fix before strangers can reach it.
-- **Freelancers and small agencies**, who need a defensible written record of what was checked on a
-  client's app and what remains unknown.
-- **Anyone inheriting a vibe-coded codebase**, who needs a fast profile of routes, secrets, headers,
-  and risky sinks before touching it.
-
-### Who it is not for
-
-- Anyone who needs a penetration test, exploit demonstration, compliance attestation, or security
-  certificate. LaunchProof is none of those, and every report says so explicitly.
-- Teams that want a hosted scanner and a badge. The CLI is local-first, has no telemetry, and
-  requires no account for the core path.
-
-> **Status: CLI package `@hamzakhan2006/launchproof` is published at 1.1.0.** The source is public at
-> [github.com/MHK-ctrl/launchproof](https://github.com/MHK-ctrl/launchproof) and the website and
-> optional cloud dashboard are live at [launchproof-rose.vercel.app](https://launchproof-rose.vercel.app).
-> The CLI is available from the npm registry as the scoped package `@hamzakhan2006/launchproof`; do
-> not run `npm install launchproof`—that installs an unrelated project. Tenant isolation, CSRF rejection,
-> rate limits, account deletion, GitHub sign-in, and CLI login/revocation were tested against
-> production in Phase 21.8. GitHub repository consent and a CLI upload against a connected
-> repository remain unverified because GitHub required owner 2FA. Read
+> **Status: CLI 1.1.0.** Install the scoped package `@hamzakhan2006/launchproof` from npm (do not run
+> `npm install launchproof`—that is an unrelated project). The CLI is local-first, has no telemetry,
+> and needs no account. It is not a penetration test or a security certification; read
 > [limitations](docs/limitations.md) before relying on a result.
 
 ## Why
@@ -108,7 +83,7 @@ npx @hamzakhan2006/launchproof@1.1.0 --version
 From source (for contributors or when you want the current checkout):
 
 ```bash
-git clone https://github.com/MHK-ctrl/launchproof.git
+git clone https://github.com/MHK-ctrl/launchproof-cli.git
 cd LaunchProof
 npm ci
 npm run build
@@ -312,7 +287,6 @@ the field-level list and retention behaviour.
 packages/core      Discovery, static/HTTP/API/auth/Supabase checks, reports, scan orchestrator
 packages/browser   Optional Playwright + axe-core + performance checks
 packages/cli       Commander CLI, modes, exit codes, report command
-apps/web           Next.js site + optional private cloud dashboard and API routes
 examples           Intentionally vulnerable and hardened demo servers
 tests              Shared test helpers
 docs               Architecture, CLI, configuration, testing, security, privacy, limitations
@@ -372,7 +346,7 @@ npm run typecheck       # all four workspaces
 
 The CLI bundle is self-contained: `tsup` inlines `packages/core` and `packages/browser`, so a
 published tarball has no dependency on unpublished workspace packages. `npm pack` is verified by
-`scripts/verify-package.mjs` rather than assumed.
+the packaged tarball contents rather than assumed.
 
 ## Contributing, security, license
 

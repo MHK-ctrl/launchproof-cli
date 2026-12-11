@@ -15,12 +15,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MHK-ctrl/launchproof.git",
+    "url": "git+https://github.com/MHK-ctrl/launchproof-cli.git",
     "directory": "packages/cli"
   },
-  "homepage": "https://github.com/MHK-ctrl/launchproof#readme",
+  "homepage": "https://github.com/MHK-ctrl/launchproof-cli#readme",
   "bugs": {
-    "url": "https://github.com/MHK-ctrl/launchproof/issues"
+    "url": "https://github.com/MHK-ctrl/launchproof-cli/issues"
   },
   "publishConfig": {
     "access": "public"

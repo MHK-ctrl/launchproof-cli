@@ -23,7 +23,6 @@ packages/browser
 packages/cli
   └─ commander commands, modes, config loading, report output, exit codes
 
-apps/web
   ├─ public Next.js pages, simulated demo, sample report viewer, docs
   ├─ optional private dashboard (Supabase Auth + PostgreSQL RLS)
   └─ API routes for repositories, scans, account, and CLI uploads
@@ -94,7 +93,7 @@ Reports are written locally under `.launchproof/` (configurable). Local scans ha
 component. The public website pages are prerendered and read a committed sample report; they never
 execute a scan.
 
-The optional cloud dashboard is a server-rendered Next.js application. It stores only GitHub profile
+The CLI is a local-first Node.js application. It stores only GitHub profile
 metadata, connected repository metadata, and sanitized scan summaries. Upload is explicit and
 requires a CLI token. It does not receive source files, `.env` values, evidence bodies, or full local
 paths. The upload payload is limited to sanitized summaries; field-level handling is described in the

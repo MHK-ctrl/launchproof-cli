@@ -53,7 +53,7 @@ describe('npm package identity', () => {
   });
 
   it('points at the repository and its subdirectory', () => {
-    expect(pkg.repository?.url).toBe('git+https://github.com/MHK-ctrl/launchproof.git');
+    expect(pkg.repository?.url).toBe('git+https://github.com/MHK-ctrl/launchproof-cli.git');
     expect(pkg.repository?.directory).toBe('packages/cli');
     expect(pkg.homepage).toBeTruthy();
   });
